@@ -2,7 +2,8 @@
 
 webDock is a modern web interface for managing Docker containers and services on Debian-based systems.
 
-![webDock Screenshot](images/screenshots/dashboard-light.png)
+![logo1](https://github.com/user-attachments/assets/a54caf49-d2b5-4fcc-b73a-78a0ec35ac9c)
+
 
 ## Quick Links
 - 📚 [Installation Guide](Installation-Guide)
